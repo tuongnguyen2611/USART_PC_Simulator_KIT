@@ -1,0 +1,14 @@
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:127:6:GPIO_DeInit	12
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:202:6:GPIO_Init	5
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:254:6:GPIO_StructInit	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:277:6:GPIO_PinLockConfig	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:323:9:GPIO_ReadInputDataBit	2
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:349:10:GPIO_ReadInputData	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:366:9:GPIO_ReadOutputDataBit	2
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:392:10:GPIO_ReadOutputData	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:412:6:GPIO_SetBits	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:433:6:GPIO_ResetBits	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:455:6:GPIO_WriteBit	2
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:480:6:GPIO_Write	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:496:6:GPIO_ToggleBits	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c:579:6:GPIO_PinAFConfig	1

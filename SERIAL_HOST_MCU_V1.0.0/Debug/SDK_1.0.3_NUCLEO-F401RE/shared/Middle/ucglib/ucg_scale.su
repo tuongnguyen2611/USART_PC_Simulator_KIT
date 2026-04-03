@@ -1,0 +1,4 @@
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/ucg_scale.c:38:6:ucg_UndoScale	16	static
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/ucg_scale.c:52:6:ucg_scale_2x2_send_next_half_byte	24	static
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/ucg_scale.c:96:11:ucg_dev_scale2x2	32	static
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/ucg_scale.c:219:6:ucg_SetScale2x2	16	static

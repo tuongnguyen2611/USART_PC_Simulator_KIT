@@ -1,0 +1,6 @@
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:66:13:delayMicroseconds	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:79:13:ucg_gpio_init	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:100:13:ucg_com_arduino_send_generic_SW_SPI	3
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:126:16:ucg_com_arduino_generic_SW_SPI	19
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:225:6:Ucglib4WireSWSPI_begin	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib/Ucglib.c:233:6:Ucglib_init	1

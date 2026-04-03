@@ -1,0 +1,4 @@
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor/lightsensor.c:50:1:LightSensor_Init	3
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor/lightsensor.c:146:1:LightSensor_MeasureUseDMAMode	1
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor/lightsensor.c:157:1:LightSensor_MeasureUsePollingMode	2
+C:/Funix/Part 3/Assignment/IOT303x_asm3_tuongntnFX71549@funix.edu.vn/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor/lightsensor.c:180:1:LightSensor_SendPacketRespond	1
