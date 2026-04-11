@@ -1,9 +1,20 @@
-Giới thiệu
+# Temperature & Humidity Monitoring System (MCU + LCD)
+## Overview
 
-Dự án sử dụng vi điều khiển để đọc dữ liệu từ cảm biến nhiệt độ - độ ẩm, xử lý nhiễu bằng bộ lọc (ví dụ Kalman), và hiển thị kết quả lên màn hình LCD.  
+This project implements a temperature and humidity monitoring system using a microcontroller (MCU), a sensor module, and an LCD display.
 
-Hệ thống hỗ trợ:  
+The system periodically samples sensor data, applies noise filtering (e.g., Kalman filter), and updates the display based on configurable timing and threshold conditions.
 
-Lấy mẫu dữ liệu định kỳ  
-Lọc nhiễu dữ liệu cảm biến  
-Cập nhật hiển thị theo chu kỳ hoặc theo ngưỡng thay đổi  
+## Features
+Sensor sampling every 1 second
+Noise reduction using Kalman Filter
+Configurable display update interval (default: 5 seconds)
+## Threshold-based update:
+Temperature: ±2°C
+Humidity: ±2%
+Real-time display on LCD
+## Hardware Requirements
+MCU: STM32F401RE
+Temperature & Humidity Sensor: Si7020  
+## System Architecture
+Sensor → MCU → LCD
